@@ -13,6 +13,7 @@ permissions:
 
 jobs:
   lint:
+    # renovate: datasource=github-runners depName=ubuntu
     runs-on: ubuntu-26.04
     permissions:
       pull-requests: read
